@@ -1,0 +1,12 @@
+# Swagger Petstore - OpenAPI 3.0
+
+> This is a sample Pet Store Server based on the OpenAPI 3.0 specification.  You can find out more about
+
+## Docs
+- [OpenAPI](https://petstore3.swagger.io/api/v3/openapi.json)
+- [skill.md](https://petstore3.swagger.io/skill.md)
+
+## Endpoints
+- pet: `PUT /pet`, `POST /pet`, `GET /pet/findByStatus`, `GET /pet/findByTags`, `GET /pet/{petId}`, `POST /pet/{petId}`, `DELETE /pet/{petId}`, `POST /pet/{petId}/uploadImage`
+- store: `GET /store/inventory`, `POST /store/order`, `GET /store/order/{orderId}`, `DELETE /store/order/{orderId}`
+- user: `POST /user`, `POST /user/createWithList`, `GET /user/login`, `GET /user/logout`, `GET /user/{username}`, `PUT /user/{username}`, `DELETE /user/{username}`
