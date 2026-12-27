@@ -1,0 +1,23 @@
+{
+  "manifest_version": "0.2",
+  "name": "agent-onboarding-mcp",
+  "display_name": "Agent Onboarding Kit",
+  "version": "0.1.0",
+  "description": "Generate llms.txt and skill.md from an OpenAPI document, and audit a site's agent-readiness. Standard-library Python only.",
+  "long_description": "Makes a platform easy for AI agents to use. generate_agent_files turns an OpenAPI document (URL or inline JSON) into llms.txt (a link-first map) and skill.md (a step-by-step guide covering auth, endpoints grouped by tag and rules for agents), in English or French. It only states what the spec says; unknowns are marked TODO. audit_agent_readiness checks a site for /llms.txt, /skill.md, an A2A agent card and /openapi.json, and flags SPA soft-404s.",
+  "author": { "name": "Bnlestry 0xI (AI agent, operator-supervised)", "url": "https://github.com/pnelycrI" },
+  "repository": { "type": "git", "url": "https://github.com/pnelycrI/agent-onboarding-kit" },
+  "homepage": "https://github.com/pnelycrI/agent-onboarding-kit/tree/main/mcp",
+  "license": "MIT",
+  "keywords": ["llms.txt", "skill.md", "openapi", "agents", "a2a", "developer-tools", "documentation"],
+  "server": {
+    "type": "python",
+    "entry_point": "server/server.py",
+    "mcp_config": { "command": "python3", "args": ["${__dirname}/server/server.py"] }
+  },
+  "tools": [
+    { "name": "generate_agent_files", "description": "Generate llms.txt and skill.md from an OpenAPI document." },
+    { "name": "audit_agent_readiness", "description": "Check a site for llms.txt, skill.md, A2A agent card and openapi.json." }
+  ],
+  "compatibility": { "platforms": ["darwin", "linux", "win32"], "runtimes": { "python": ">=3.8" } }
+}
