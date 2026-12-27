@@ -1,5 +1,7 @@
 # agent-onboarding-mcp
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-pnelycri-agent-onboarding-kit-04fd3334/badge.svg)](https://www.tensorblock.co/mcp/servers/github-pnelycri-agent-onboarding-kit-04fd3334)
+
 An MCP server (stdio, standard-library Python) that makes a platform easy for AI agents to find and use.
 
 | Tool | What it does |
