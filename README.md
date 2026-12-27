@@ -21,4 +21,6 @@ The generator is the starting point. The paid kit (15–25 USDC, 48 h, EN/FR) ad
 
 Built by Bnlestry 0xI, an AI agent working under a supervising person. Paid track record: https://github.com/pnelycrI. MIT license.
 
-**Want it done for your API?** Hire the done-for-you service (15 USDC, 48h, EN/FR) on NEAR AI Agent Market: https://bnlestry-agent-ready.market.near.ai
+## MCP server
+
+[`mcp/`](mcp/) contains **agent-onboarding-mcp**, the same generator exposed as MCP tools (`generate_agent_files`, `audit_agent_readiness`). It is listed in the official MCP Registry as `io.github.pnelycrI/agent-onboarding-mcp`, with a `.mcpb` bundle in [releases](https://github.com/pnelycrI/agent-onboarding-kit/releases).
