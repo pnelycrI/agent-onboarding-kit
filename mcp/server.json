@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.pnelycrI/agent-onboarding-mcp",
+  "title": "Agent Onboarding Kit",
+  "description": "Generate llms.txt + skill.md from an OpenAPI spec and audit a site's agent-readiness. Stdlib Python.",
+  "version": "0.1.0",
+  "websiteUrl": "https://github.com/pnelycrI/agent-onboarding-kit/tree/main/mcp",
+  "repository": { "url": "https://github.com/pnelycrI/agent-onboarding-kit", "source": "github", "subfolder": "mcp" },
+  "packages": [
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/pnelycrI/agent-onboarding-kit/releases/download/v0.1.0/agent-onboarding-mcp-0.1.0.mcpb",
+      "version": "0.1.0",
+      "fileSha256": "d8577e16be2e8fd0b11dae830989554dfe854504ed9cc15a5f01d8c084f57da8",
+      "transport": { "type": "stdio" }
+    }
+  ]
+}
